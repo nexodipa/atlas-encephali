@@ -1,5 +1,15 @@
 # Atlas Encephali
 
+[Abrir atlas del encéfalo](https://nexodipa.github.io/atlas-encephali/) · [Abrir módulo endocrino](https://nexodipa.github.io/atlas-encephali/endocrino/) · [English overview](#english-overview)
+
+## English overview
+
+Atlas Encephali is a browser-based 3D learning tool for neuroanatomy and endocrine physiology. [Explore the brain atlas](https://nexodipa.github.io/atlas-encephali/) to identify brain regions and explore anatomical layers, or [open the endocrine module](https://nexodipa.github.io/atlas-encephali/endocrino/) to follow animated hormone feedback loops and try practice questions. Start in the browser; no installer is needed. The language selector switches interface labels to English; some learning content may remain in Spanish.
+
+For teaching and self-study only, not for diagnosis or clinical decisions. See the sources and licenses below for reuse terms.
+
+## Panorama en español
+
 Atlas 3D interactivo con fines de enseñanza para medicina y salud mental. Tiene dos módulos, enlazados entre sí desde la cabecera:
 
 - **Módulo 01 · Encéfalo** (`index.html`): anatomía, patología, simulación clínica, fármacos, estudio y aprendizaje.
