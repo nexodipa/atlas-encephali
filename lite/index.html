@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Dos esquemas de neuroanatomía y fisiología endocrina, y una pregunta con respuesta explicada. Sin WebGL ni instalaciones.">
+<title>Atlas Encephali · Recorrido ligero</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1720;--card:#172733;--line:#476475;--txt:#eff7fa;--muted:#c2d4dd;--mint:#9cebd8;--focus:#ffe19a}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:1rem/1.58 system-ui,sans-serif}
+.wrap{width:min(100% - 2rem,64rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-10rem;background:var(--focus);color:#152126;padding:.6rem}
+.skip:focus{top:1rem}
+header{border-bottom:1px solid var(--line);padding:1.2rem 0}
+header a,footer a{display:inline-flex;min-height:44px;align-items:center}
+a{color:var(--mint);text-underline-offset:.18em}
+a:focus-visible,input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+main{padding:2.2rem 0 3rem}
+h1,h2{font-weight:650;line-height:1.2;overflow-wrap:anywhere}
+h1{font-size:clamp(2rem,6vw,3.5rem);margin:.3em 0}
+h2{font-size:clamp(1.4rem,4vw,1.85rem);margin:.35em 0 .65em}
+p{margin:.5rem 0 .85rem}
+.kicker{font-size:.86rem;text-transform:uppercase;font-weight:700;letter-spacing:.09em;color:var(--mint)}
+.lead{max-width:42rem;color:var(--muted)}
+.lessons{display:grid;gap:1rem;margin:2rem 0;align-items:start}
+.card{padding:clamp(.9rem,3vw,1.4rem);background:var(--card);border:1px solid var(--line);border-radius:1rem;min-width:0}
+@media(min-width:47rem){.lessons{grid-template-columns:1fr 1fr}}
+figure{margin:.9rem 0}
+svg{display:block;width:100%;height:auto;background:#10202b;border:1px solid var(--line);border-radius:.7rem}
+figcaption{margin-top:.45rem;color:var(--muted);font-size:.88rem}
+fieldset{border:0;padding:0;margin:0 0 .8rem;min-width:0}
+legend{font-weight:600;padding:0;margin-bottom:.55rem}
+label{display:flex;align-items:center;gap:.65rem;min-height:48px;padding:.45rem .6rem;margin:.45rem 0;border:1px solid var(--line);border-radius:.5rem;cursor:pointer}
+label:focus-within,label:hover{border-color:var(--mint)}
+input[type=radio]{margin:0;width:1.18rem;height:1.18rem;flex:0 0 auto;accent-color:var(--mint)}
+button{min-height:44px;padding:.45rem .85rem;border:0;border-radius:.45rem;background:var(--mint);color:#0d2223;font:inherit;font-weight:700;cursor:pointer}
+.status{margin:.8rem 0 0;padding:.65rem .85rem;border-left:3px solid var(--mint);background:#10202b}
+.status:empty{padding:0;border:0;margin:0}
+details{margin-top:1rem}
+summary{cursor:pointer;color:var(--mint);min-height:44px;display:list-item;padding:.4rem 0}
+footer{padding:1rem 0;border-top:1px solid var(--line);color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="wrap"><a href="../">Volver al Atlas 3D</a></div></header>
+<main class="wrap" id="contenido">
+  <p class="kicker">Atlas Encephali · Recorrido ligero</p>
+  <h1>Del cerebro a las hormonas</h1>
+  <p class="lead">Explora dos esquemas y responde una pregunta. Esta página funciona sin WebGL, sin descargar modelos 3D y sin servicios externos.</p>
+  <div class="lessons">
+    <section class="card" aria-labelledby="corteza">
+      <p class="kicker">01 · Neuroanatomía</p>
+      <h2 id="corteza">Superficie y profundidad</h2>
+      <figure>
+        <svg viewBox="0 0 360 215" role="img" aria-labelledby="brain-title brain-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="brain-title">Vista esquemática lateral de un hemisferio</title>
+          <desc id="brain-desc">Un contorno verde señala la superficie cortical; un óvalo ámbar representa una estructura profunda bajo esa superficie. La posición y el tamaño son ilustrativos.</desc>
+          <path d="M55 122 Q33 108 42 84 Q39 63 59 53 Q71 31 101 35 Q126 20 154 33 Q185 20 210 39 Q244 44 242 74 Q264 87 254 113 Q242 139 215 140 Q207 165 175 166 Q147 169 134 151 Q110 163 88 147 Q62 146 55 122Z" fill="#285061" stroke="#9cebd8" stroke-width="4"/>
+          <path d="M72 63q34-15 48 9m12-20q24-9 45 7m17-8q24 6 32 19M58 91q26-13 57 4m12-15q36-10 58 8m14-9q23 1 35 18M67 118q23-11 49-3m72 6q17 5 20 17m-85 0q20 9 39 1" fill="none" stroke="#76a1b1" stroke-width="2" stroke-linecap="round"/>
+          <ellipse cx="154" cy="111" rx="24" ry="16" fill="#ffe19a" stroke="#10202b" stroke-width="3"/>
+          <path d="M224 52 265 74h53M153 120l86 60h79" fill="none" stroke="#eff7fa" stroke-width="1.5"/>
+          <circle cx="318" cy="74" r="4" fill="#9cebd8"/><circle cx="318" cy="180" r="4" fill="#ffe19a"/>
+          <text x="267" y="66" fill="#eff7fa" font-family="system-ui,sans-serif" font-size="15">Superficie</text>
+          <text x="251" y="198" fill="#eff7fa" font-family="system-ui,sans-serif" font-size="15">Profundidad</text>
+        </svg>
+        <figcaption>Esquema original, no a escala. El óvalo no señala una región anatómica concreta.</figcaption>
+      </figure>
+      <p>La corteza forma la capa externa del cerebro. Algunas estructuras, como el tálamo, quedan más profundas. Una vista de superficie no basta para ubicarlas.</p>
+    </section>
+    <section class="card" aria-labelledby="retro">
+      <p class="kicker">02 · Fisiología endocrina</p>
+      <h2 id="retro">Una señal que se regula</h2>
+      <figure>
+        <svg viewBox="0 0 360 215" role="img" aria-labelledby="axis-title axis-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="axis-title">Eje hipotálamo, hipófisis y tiroides</title>
+          <desc id="axis-desc">El hipotálamo estimula a la hipófisis mediante TRH; la hipófisis estimula a la tiroides mediante TSH. Las hormonas tiroideas frenan la señal del hipotálamo y la hipófisis.</desc>
+          <g font-family="system-ui,sans-serif" font-size="15" fill="#eff7fa">
+            <g fill="#285061" stroke="#8fc9d6" stroke-width="2"><rect x="25" y="15" width="144" height="36" rx="8"/><rect x="25" y="88" width="144" height="36" rx="8"/><rect x="25" y="162" width="144" height="36" rx="8"/></g>
+            <text x="42" y="39">Hipotálamo</text><text x="42" y="112">Hipófisis</text><text x="42" y="186">Tiroides</text>
+            <text x="110" y="75">TRH</text><text x="110" y="149">TSH</text>
+            <g stroke="#9cebd8" stroke-width="2.5" fill="none"><path d="M96 52v30m-5-7 5 7 5-7M96 125v31m-5-7 5 7 5-7"/></g>
+            <g stroke="#ffe19a" stroke-width="2.5" fill="none"><path d="M171 180h139V32H181m-2-7v14M310 106H181m-2-7v14"/></g>
+            <text x="199" y="135" fill="#ffe19a">Retroalimentación</text><text x="199" y="155" fill="#ffe19a">negativa</text>
+          </g>
+        </svg>
+        <figcaption>Esquema original simplificado. Las flechas verdes indican estímulo; las líneas doradas con barra indican freno.</figcaption>
+      </figure>
+      <p>La hipófisis estimula a la tiroides con TSH. Cuando aumentan las hormonas tiroideas, el hipotálamo y la hipófisis tienden a bajar su señal. Eso ayuda a estabilizar el sistema.</p>
+    </section>
+  </div>
+  <section class="card" aria-labelledby="practica">
+    <p class="kicker">03 · Comprueba lo entendido</p>
+    <h2 id="practica">Lee el circuito</h2>
+    <form id="quiz" hidden>
+      <fieldset>
+        <legend>En este esquema, ¿qué suele hacer la hipófisis cuando aumentan las hormonas tiroideas?</legend>
+        <label><input type="radio" name="respuesta" value="sube" required> Aumenta la señal de TSH.</label>
+        <label><input type="radio" name="respuesta" value="baja"> Reduce la señal de TSH.</label>
+        <label><input type="radio" name="respuesta" value="igual"> La señal de TSH nunca cambia.</label>
+      </fieldset>
+      <button type="submit">Comprobar respuesta</button>
+      <p class="status" id="feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+    </form>
+    <details>
+      <summary>Ver explicación del ejercicio</summary>
+      <p>La hipófisis reduce la señal de TSH. En este ejemplo, el aumento de hormonas tiroideas frena a los centros que estimulan a la tiroides. Eso es retroalimentación negativa.</p>
+    </details>
+  </section>
+</main>
+<footer><div class="wrap"><p>Recurso educativo. No sirve para diagnosticar ni interpretar análisis clínicos.</p><a href="../endocrino/">Ir al módulo endocrino completo</a></div></footer>
+<script>
+(function(){
+  'use strict';
+  const form=document.getElementById('quiz');
+  const feedback=document.getElementById('feedback');
+  form.hidden=false;
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    const value=new FormData(form).get('respuesta');
+    if(!value)return;
+    feedback.textContent=value==='baja'
+      ?'Correcto. Más hormonas tiroideas frenan la señal de la hipófisis y se reduce la TSH.'
+      :'No es esa. Sigue la línea dorada del esquema: las hormonas tiroideas frenan la señal. Puedes volver a intentarlo.';
+  });
+  form.addEventListener('change',function(){feedback.textContent='';});
+})();
+</script>
+</body>
+</html>
