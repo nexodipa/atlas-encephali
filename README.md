@@ -1,6 +1,15 @@
 # Atlas Encephali
 
+Atlas 3D interactivo para aprender neuroanatomía y fisiología endocrina en el navegador. Úsalo para explorar modelos y practicar conceptos, no para diagnosticar ni tomar decisiones clínicas.
+
 [Abrir atlas del encéfalo](https://nexodipa.github.io/atlas-encephali/) · [Abrir módulo endocrino](https://nexodipa.github.io/atlas-encephali/endocrino/) · [English overview](#english-overview)
+
+## Por dónde empezar
+
+- **Encéfalo:** gira el modelo, selecciona una región y lee su ficha. Compara la capa de corteza con las estructuras que quedan debajo.
+- **Endocrino:** selecciona una glándula, sigue un eje hormonal animado y pasa a las preguntas para comprobar qué entendiste.
+
+No necesitas un instalador. Para reutilizar texto, imágenes o datos, revisa las [licencias del proyecto](#licencias-del-proyecto) y las [condiciones de cada fuente](#fuentes-y-licencias-de-los-datos); no todos los materiales tienen la misma licencia.
 
 ## English overview
 
