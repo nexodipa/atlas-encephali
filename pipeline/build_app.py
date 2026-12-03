@@ -2,6 +2,7 @@
 
 - three.js r128 y las fuentes (Spectral, IBM Plex Sans y Mono, subconjuntos latinos) van dentro del HTML.
 - Añade manifiesto, iconos y un service worker que guarda la página para usarla sin conexión.
+- Incluye el recorrido ligero de lite/ sin modificar sus recursos.
 - Salida: app/www/  (se publica en GitHub Pages y la empaqueta la app de escritorio en app/electron/).
 
 Uso: python pipeline/build_app.py  (después de build_page.py; necesita node_modules con three@0.128.0 y @fontsource/*;
@@ -48,11 +49,17 @@ def standalone(html, pre):
 html = standalone(open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read(), '')
 endo = standalone(open(os.path.join(ROOT, 'endocrino', 'index.html'), encoding='utf-8').read(), '../')
 
+lite_source = os.path.join(ROOT, 'lite', 'index.html')
+if not os.path.isfile(lite_source):
+    raise FileNotFoundError(f'Falta el recorrido ligero: {lite_source}')
+
 if os.path.exists(WWW): shutil.rmtree(WWW)
 os.makedirs(os.path.join(WWW, 'icons'))
 open(os.path.join(WWW, 'index.html'), 'w', encoding='utf-8').write(html)
 os.makedirs(os.path.join(WWW, 'endocrino'))
 open(os.path.join(WWW, 'endocrino', 'index.html'), 'w', encoding='utf-8').write(endo)
+os.makedirs(os.path.join(WWW, 'lite'))
+shutil.copyfile(lite_source, os.path.join(WWW, 'lite', 'index.html'))
 for f in os.listdir(os.path.join(ROOT, 'app', 'icons')):
     if f.endswith('.png'): shutil.copy(os.path.join(ROOT, 'app', 'icons', f), os.path.join(WWW, 'icons', f))
 
