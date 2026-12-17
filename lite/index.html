@@ -48,7 +48,7 @@ footer{padding:1rem 0;border-top:1px solid var(--line);color:var(--muted)}
 <main class="wrap" id="contenido">
   <p class="kicker">Atlas Encephali · Recorrido ligero</p>
   <h1>Del cerebro a las hormonas</h1>
-  <p class="lead">Explora dos esquemas y responde una pregunta. Esta página funciona sin WebGL, sin descargar modelos 3D y sin servicios externos.</p>
+  <p class="lead">Explora circuitos y responde dos preguntas. Esta página funciona sin WebGL, sin descargar modelos 3D y sin servicios externos.</p>
   <div class="lessons">
     <section class="card" aria-labelledby="corteza">
       <p class="kicker">01 · Neuroanatomía</p>
@@ -108,6 +108,32 @@ footer{padding:1rem 0;border-top:1px solid var(--line);color:var(--muted)}
       <p>La hipófisis reduce la señal de TSH. En este ejemplo, el aumento de hormonas tiroideas frena a los centros que estimulan a la tiroides. Eso es retroalimentación negativa.</p>
     </details>
   </section>
+  <section class="card" aria-labelledby="via-visual">
+    <p class="kicker">04 · Neurociencia de la percepción</p>
+    <h2 id="via-visual">De la retina a la corteza visual</h2>
+    <p>La percepción visual no ocurre en un solo punto. Sigue la ruta principal hacia la corteza:</p>
+    <ol>
+      <li><strong>Retina:</strong> transforma la luz en señales neuronales. Los axones de sus células ganglionares forman el nervio óptico.</li>
+      <li><strong>Quiasma óptico:</strong> una parte de esas fibras cruza al hemisferio opuesto; no cruzan todas.</li>
+      <li><strong>Núcleo geniculado lateral (tálamo):</strong> recibe señales de la retina y las transmite hacia la corteza visual.</li>
+      <li><strong>Corteza visual primaria (V1):</strong> recibe esa información en el lóbulo occipital. Participa en el procesamiento inicial; no explica por sí sola toda la percepción visual.</li>
+    </ol>
+    <form id="quiz-visual" hidden>
+      <fieldset>
+        <legend>En esta ruta, ¿qué estructura transmite a la corteza señales que llegan desde la retina?</legend>
+        <label><input type="radio" name="via" value="quiasma" required> Quiasma óptico</label>
+        <label><input type="radio" name="via" value="geniculado"> Núcleo geniculado lateral</label>
+        <label><input type="radio" name="via" value="corteza"> Corteza visual primaria</label>
+      </fieldset>
+      <button type="submit">Comprobar respuesta de la vía visual</button>
+      <p class="status" id="feedback-visual" role="status" aria-live="polite" aria-atomic="true"></p>
+    </form>
+    <details>
+      <summary>Ver explicación de la vía visual</summary>
+      <p>El núcleo geniculado lateral, que pertenece al tálamo, es el relevo entre la retina y la corteza en esta ruta. El quiasma es un punto de cruce parcial de fibras y V1 es el destino cortical del esquema.</p>
+    </details>
+    <p>Fuentes: <a href="https://www.nei.nih.gov/research-and-training/research-news/nih-researchers-identify-brain-circuits-responsible-for-visual-acuity">National Eye Institute: circuitos visuales</a> y <a href="https://www.nei.nih.gov/sites/default/files/nei-pdfs/nei_vision_report.pdf#page=121">esquema de la vía visual en el informe del NEI</a>.</p>
+  </section>
 </main>
 <footer><div class="wrap"><p>Recurso educativo. No sirve para diagnosticar ni interpretar análisis clínicos.</p><a href="../endocrino/">Ir al módulo endocrino completo</a></div></footer>
 <script>
@@ -125,6 +151,20 @@ footer{padding:1rem 0;border-top:1px solid var(--line);color:var(--muted)}
       :'No es esa. Sigue la línea dorada del esquema: las hormonas tiroideas frenan la señal. Puedes volver a intentarlo.';
   });
   form.addEventListener('change',function(){feedback.textContent='';});
+  const visual=document.getElementById('quiz-visual');
+  const visualFeedback=document.getElementById('feedback-visual');
+  const responses={
+    geniculado:'Correcto. El núcleo geniculado lateral es el relevo talámico hacia la corteza.',
+    quiasma:'El quiasma permite que parte de las fibras cambie de lado; no es el relevo talámico.',
+    corteza:'V1 recibe la señal. Busca el paso anterior, dentro del tálamo.'
+  };
+  visual.hidden=false;
+  visual.addEventListener('submit',function(event){
+    event.preventDefault();
+    const answer=new FormData(visual).get('via');
+    visualFeedback.textContent=responses[answer]||'';
+  });
+  visual.addEventListener('change',function(){visualFeedback.textContent='';});
 })();
 </script>
 </body>
